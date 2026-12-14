@@ -17,7 +17,7 @@ Website: [runbooks.cloud](https://runbooks.cloud)
 brew install runbook-cloud/tap/sev
 sev init
 sev doctor
-sev next
+sev next cka
 ```
 
 Or pull the signed multi-arch OCI container image (`ghcr.io/runbook-cloud/sevzero:1.1.0`) or install with Go (`go install github.com/runbook-cloud/sevzero/cmd/sev@v1.1.0`).
